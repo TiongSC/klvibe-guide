@@ -1,6 +1,8 @@
-# Weekly Monday article
+# Daily and weekly articles
 
-Every Monday a new guide is drafted, checked by the owner, then published.
+A new guide is drafted every day (the Monday one is the full week ahead), checked by the owner, then published.
+Daily topics rotate, for example: what's on today and tonight, this weekend, free events this week, family days out,
+new listings, one area of the Klang Valley. Never repeat the same slug.
 
 ## Steps
 
