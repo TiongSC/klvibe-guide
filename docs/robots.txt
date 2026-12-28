@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tiongsc.github.io/klvibe-guide/sitemap.xml

@@ -1,0 +1,15 @@
+{
+  "name": "KLVibe Guide",
+  "tagline": "Weekly plain-English guides to what's on in Kuala Lumpur and the Klang Valley",
+  "base_url": "https://tiongsc.github.io/klvibe-guide",
+  "about": "KLVibe Guide is the weekly companion blog to KLVibe (klvibe.com), a free community events calendar for Kuala Lumpur and the wider Klang Valley. Every Monday it picks the events worth knowing about for the week ahead and links each one to its full listing on klvibe.com, where dates, times, prices and organiser links are kept up to date.",
+  "author": "KLVibe",
+  "main_site": "https://klvibe.com",
+  "main_site_pages": [
+    ["Full events calendar", "https://klvibe.com/", "Every listed event in Kuala Lumpur and the Klang Valley, by day"],
+    ["Things to do in KL this week", "https://klvibe.com/this-week", "Plain-text roundup of everything starting or still on this week"],
+    ["Things to do in KL this weekend", "https://klvibe.com/this-weekend", "Plain-text roundup for Saturday and Sunday"],
+    ["Pasar malam guide", "https://klvibe.com/pasar-malam", "Night markets around the Klang Valley"],
+    ["What's new", "https://klvibe.com/whats-new", "Events most recently added to the calendar"]
+  ]
+}

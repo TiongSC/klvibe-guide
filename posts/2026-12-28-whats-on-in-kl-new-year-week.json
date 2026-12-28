@@ -1,0 +1,82 @@
+{
+  "slug": "whats-on-in-kl-new-year-week-2026",
+  "title": "What's on in KL this week: New Year's Eve countdowns and more (28 Dec 2026 to 3 Jan 2027)",
+  "date": "2026-12-28",
+  "week_start": "2026-12-28",
+  "week_end": "2027-01-03",
+  "description": "Free and ticketed New Year's Eve countdowns in Kuala Lumpur and the Klang Valley, plus family shows, comedy, live music and exhibitions for 28 Dec 2026 to 3 Jan 2027.",
+  "intro": [
+    "New Year's Eve falls on a Thursday this year, and New Year's Day on Friday, so this is a long weekend for many people in Kuala Lumpur and Selangor. Most of the big nights land on 31 December, but there is plenty on either side of it too.",
+    "Below are the events we think are most worth knowing about, grouped by the kind of night you want. Each one links to its full listing on KLVibe, where you'll find the organiser's own link, the venue and the latest times and prices."
+  ],
+  "sections": [
+    {
+      "heading": "Free New Year's Eve countdowns",
+      "text": "If you want fireworks and a crowd without buying a ticket, these four are listed as free.",
+      "events": [
+        {"id": 2065, "name": "KLCC New Year Countdown", "start": "2026-12-31T20:00", "end": "2026-12-31T23:59", "when": "Thu 31 Dec, listed from 8pm", "venue": "Esplanade, KLCC Park", "area": "Kuala Lumpur", "price": "Free", "free": true, "note": "The poster doesn't give a start time, so check the listing before you head out."},
+        {"id": 2066, "name": "The Exchange TRX New Year's Eve Countdown Celebration", "start": "2026-12-31T20:00", "end": "2027-01-01T01:00", "when": "Thu 31 Dec, 8pm to 1am", "venue": "Raintree Plaza and TRX City Park, The Exchange TRX", "area": "Kuala Lumpur", "price": "Free", "free": true},
+        {"id": 1965, "name": "2027 New Year Festival: Spirit of Malaysia", "start": "2026-12-30T10:00", "end": "2027-01-03T23:59", "when": "Wed 30 Dec to Sun 3 Jan, 10am to midnight", "venue": "Dataran Merdeka", "area": "Kuala Lumpur", "price": "Free", "free": true, "note": "A five-day festival, so you can go on a quieter evening instead of the 31st."},
+        {"id": 1892, "name": "SQUARE UP! 3, 2, ONE! NYE Countdown Carnival 2027", "start": "2026-12-31T20:00", "end": "2026-12-31T23:55", "when": "Thu 31 Dec, 8pm to 11:55pm", "venue": "Jaya One", "area": "Petaling Jaya", "price": "Free", "free": true, "note": "Listed as a family event."}
+      ]
+    },
+    {
+      "heading": "Ticketed New Year's Eve nights",
+      "text": "For a view, a party or a dinner, here are four of the ticketed countdowns on KLVibe.",
+      "events": [
+        {"id": 2016, "name": "The Countdown Festival at KL Tower", "start": "2026-12-31T00:00", "end": "2026-12-31T23:59", "when": "Thu 31 Dec", "venue": "Sky Terrace, Menara Kuala Lumpur (KL Tower)", "area": "Kuala Lumpur", "price": "From RM288", "note": "The listing mentions live bands, fireworks, a drone show and a festive bazaar."},
+        {"id": 2041, "name": "Festival Cerita Malaysia Kita: Memori Tercipta (NYE at Sunway Lagoon)", "start": "2026-12-31T16:30", "end": "2027-01-01T00:30", "when": "Thu 31 Dec, 4:30pm to 12:30am", "venue": "Surf Beach, Sunway Lagoon", "area": "Bandar Sunway", "price": "Ticketed, see listing", "note": "A concert line-up that includes Shila Amzah, SonaOne and Halida Ramlee."},
+        {"id": 1919, "name": "Countdown to 2027 at SkyBar", "start": "2026-12-31T20:00", "end": "2027-01-01T00:30", "when": "Thu 31 Dec, 8pm to 12:30am", "venue": "SkyBar, Traders Hotel Kuala Lumpur", "area": "Kuala Lumpur", "price": "Packages from RM1,888 nett"},
+        {"id": 2019, "name": "Bobo's New Year's Eve Blowout", "start": "2026-12-31T22:00", "end": "2026-12-31T23:59", "when": "Thu 31 Dec, from 10pm", "venue": "BoboKL", "area": "Kuala Lumpur", "price": "RM300"}
+      ]
+    },
+    {
+      "heading": "Year-end markets and fireworks in Sunway",
+      "text": "Sunway is running two separate year-end markets, one of them for the whole week.",
+      "events": [
+        {"id": 2043, "name": "Year-End Bonanza: Common Market and NYE Fireworks at Sunway Square", "start": "2026-12-29T12:00", "end": "2027-01-03T22:00", "when": "Tue 29 Dec to Sun 3 Jan, noon to 10pm", "venue": "Sunway Square Mall", "area": "Bandar Sunway", "price": "See listing"},
+        {"id": 2042, "name": "Year-End Bonanza: NYE Fireworks and Common Market at Sunway Pyramid", "start": "2026-12-31T12:00", "end": "2027-01-01T01:00", "when": "Thu 31 Dec, noon to 1am", "venue": "Sunway Pyramid", "area": "Petaling Jaya", "price": "See listing"}
+      ]
+    },
+    {
+      "heading": "Before the countdown: live music and comedy",
+      "text": "Three good nights out earlier in the week, from Tuesday to Wednesday.",
+      "events": [
+        {"id": 1831, "name": "70s, 80s and 90s: The Ultimate Soul Mixtape with Jo Lixian", "start": "2026-12-29T20:30", "end": "2026-12-29T22:30", "when": "Tue 29 Dec, 8:30pm", "venue": "BoboKL", "area": "Kuala Lumpur", "price": "RM80"},
+        {"id": 1842, "name": "GWRM 2027 Pre-New Year's Eve Comedy Show", "start": "2026-12-30T20:30", "end": "2026-12-30T22:30", "when": "Wed 30 Dec, 8:30pm", "venue": "KL Comedy Corner", "area": "Subang Jaya", "price": "From RM30"},
+        {"id": 1671, "name": "RESPECT: A celebration of the woman who made music history", "start": "2026-12-30T20:30", "end": "2026-12-30T22:30", "when": "Wed 30 Dec, 8:30pm", "venue": "BoboKL", "area": "Kuala Lumpur", "price": "RM180"}
+      ]
+    },
+    {
+      "heading": "For families over the holidays",
+      "text": "Something for the kids on the days off, most of them running past New Year.",
+      "events": [
+        {"id": 1977, "name": "Roald Dahl's Charlie and the Chocolate Factory: The New Musical", "start": "2026-12-28T00:00", "end": "2027-01-10T23:59", "when": "On now until Sun 10 Jan", "venue": "Jeffrey Cheah Performing Arts Centre (JCPAC)", "area": "Bandar Sunway", "price": "From RM120"},
+        {"id": 1967, "name": "The LEGO Pop Up at Ombak KLCC", "start": "2026-12-28T00:00", "end": "2027-01-03T23:59", "when": "On now until Sun 3 Jan", "venue": "Ombak KLCC", "area": "Kuala Lumpur", "price": "See listing"},
+        {"id": 2059, "name": "World Dragon and Lion Dance Extravaganza 2027", "start": "2027-01-01T00:00", "end": "2027-02-01T23:59", "when": "Fri 1 Jan to Mon 1 Feb", "venue": "LaLaport BBCC", "area": "Kuala Lumpur", "price": "See listing"},
+        {"id": 1997, "name": "Japanese New Year at LaLaport BBCC", "start": "2026-12-30T00:00", "end": "2027-01-10T23:59", "when": "Wed 30 Dec to Sun 10 Jan", "venue": "LaLaport BBCC", "area": "Kuala Lumpur", "price": "See listing"}
+      ]
+    },
+    {
+      "heading": "Quieter days: galleries and exhibitions",
+      "text": "For New Year's Day or any slow afternoon, these exhibitions are on through the week and beyond.",
+      "events": [
+        {"id": 1796, "name": "Aura Baru", "start": "2026-12-29T10:00", "end": "2027-01-03T22:00", "when": "Tue 29 Dec to Sun 3 Jan, 10am to 10pm", "venue": "Central Market Kuala Lumpur", "area": "Kuala Lumpur", "price": "See listing"},
+        {"id": 2039, "name": "Tatreez: Reclaiming Palestine through Embroidery", "start": "2026-06-19T09:30", "end": "2027-04-25T18:00", "when": "On now until 25 Apr, 9:30am to 6pm", "venue": "Islamic Arts Museum Malaysia", "area": "Kuala Lumpur", "price": "Museum entrance fee"},
+        {"id": 1381, "name": "A to Z of Southeast Asian Art: A Critical Dictionary", "start": "2026-12-28T00:00", "end": "2027-04-04T23:59", "when": "On now until 4 Apr", "venue": "Muara Arts Gallery", "area": "Kuala Lumpur", "price": "Free", "free": true},
+        {"id": 1364, "name": "Chia-Wei Hsu: Always Ambiguous With the Passage of Time", "start": "2026-12-28T00:00", "end": "2027-02-28T23:59", "when": "On now until 28 Feb", "venue": "ILHAM Gallery", "area": "Kuala Lumpur", "price": "See listing"}
+      ]
+    },
+    {
+      "heading": "Coming up next week",
+      "text": "One big date to plan around if you haven't got tickets yet.",
+      "events": [
+        {"id": 2033, "name": "NCT 127 5th Tour \"NEO CITY: Kuala Lumpur, The Redline\"", "start": "2027-01-09T16:00", "end": "2027-01-09T22:00", "when": "Sat 9 Jan, 4pm", "venue": "Unifi Arena, Bukit Jalil", "area": "Kuala Lumpur", "price": "RM399 to RM1,099, plus fees"}
+      ]
+    }
+  ],
+  "outro": [
+    "Getting to KLCC, TRX or Dataran Merdeka on New Year's Eve is usually easier by train than by car, so check Rapid KL's own announcements for any extended train hours on the night.",
+    "Times and prices above come from the KLVibe listings on 28 December 2026. Organisers do change details, so open the listing before you go. For everything else on this week, see the full roundup at klvibe.com/this-week."
+  ]
+}
